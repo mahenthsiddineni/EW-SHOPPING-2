@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Account — EW Shopping</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-page">
+
+    <div class="auth-visual">
+          <span class="mark">
+                <img src="EW LOGO.webp" alt="EW Shopping logo" class="logo-img">
+            </span>
+        <h1>Join<span class="accent-word">EW Shopping</span></h1>
+        <p class="tagline">Create your free account to unlock exclusive deals, faster checkout, and a shopping experience built around you.</p>
+        <div class="auth-stripes"><span></span><span></span><span></span></div>
+    </div>
+
+    <div class="auth-form-panel">
+        <div class="auth-card">
+            <h2>Create Account</h2>
+            <p class="auth-sub">Join us for an amazing experience</p>
+
+            <form id="registerForm">
+                <div class="input-group">
+                    <input type="text" placeholder="Full Name *" required>
+                    <span class="field-icon">👤</span>
+                </div>
+
+                <div class="input-group">
+                    <input type="tel" placeholder="Mobile Number *" maxlength="10" required>
+                    <span class="field-icon">📱</span>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" placeholder="Email Address *" required>
+                    <span class="field-icon">@</span>
+                </div>
+
+                <div class="input-group">
+                    <input type="number" placeholder="Age *" min="13" max="120" required>
+                    <span class="field-icon">🎂</span>
+                </div>
+
+                <div class="gender-group">
+                    <label>Gender *</label>
+                    <div class="gender-options">
+                        <label><input type="radio" name="gender" value="male" required> Male</label>
+                        <label><input type="radio" name="gender" value="female"> Female</label>
+                        <label><input type="radio" name="gender" value="other"> Other</label>
+                    </div>
+                </div>
+
+                <button type="submit" class="auth-btn" id="createBtn">Create Account →</button>
+
+                <div class="auth-terms" style="margin-top:20px;">
+                    By registering, you agree to our <a href="#">Terms of Use</a> and <a href="#">Privacy Policy</a>.
+                </div>
+            </form>
+
+            <div class="auth-footer-line">
+                Already have an account? <a href="login.html">Sign In</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script>
+document.getElementById('registerForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const btn = document.getElementById('createBtn');
+  btn.textContent = 'Creating your account…';
+  btn.disabled = true;
+  setTimeout(()=>{ window.location.href = 'login.html'; }, 700);
+});
+</script>
+
+</body>
+</html>

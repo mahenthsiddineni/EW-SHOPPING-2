@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign In — EW Shopping</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-page">
+
+    <div class="auth-visual">
+          <span class="mark">
+                <img src="EW LOGO.webp" alt="EW Shopping logo" class="logo-img">
+            </span>
+        <h1>Welcome back to<span class="accent-word">EW Shopping</span></h1>
+        <p class="tagline">Discover amazing products, exclusive deals, and a seamless shopping experience — sign in to pick up right where you left off.</p>
+        <div class="auth-stripes"><span></span><span></span><span></span></div>
+    </div>
+
+    <div class="auth-form-panel">
+        <div class="auth-card">
+            <h2>Welcome Back!</h2>
+            <p class="auth-sub" id="authSub">Sign in to access your account</p>
+
+            <div class="otp-note" id="otpNote">OTP sent! Enter the 6-digit code to continue.</div>
+
+            <form id="loginForm">
+                <div class="input-group" id="mobileGroup">
+                    <input type="tel" id="mobileInput" placeholder="Enter Mobile number" maxlength="10" required>
+                    <span class="field-icon">📱</span>
+                </div>
+
+                <div class="input-group" id="emailGroup" style="display:none;">
+                    <input type="email" id="emailInput" placeholder="Enter Email address">
+                    <span class="field-icon">@</span>
+                </div>
+
+                <div class="input-group" id="otpGroup" style="display:none;">
+                    <input type="text" id="otpInput" placeholder="Enter OTP" maxlength="6">
+                    <span class="field-icon">🔒</span>
+                </div>
+
+                <div class="auth-alt-line">
+                    Login with <a href="#" id="toggleMode">Email</a>
+                </div>
+
+                <div class="auth-terms">
+                    By continuing, you agree to our <a href="#">Terms of Use</a> and <a href="#">Privacy Policy</a>.
+                </div>
+
+                <button type="submit" class="auth-btn" id="authBtn">Generate OTP →</button>
+            </form>
+
+            <div class="auth-footer-line">
+                New to EwShopping? <a href="register.html">Create an account</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script>
+(function(){
+  const toggle = document.getElementById('toggleMode');
+  const mobileGroup = document.getElementById('mobileGroup');
+  const emailGroup = document.getElementById('emailGroup');
+  const authBtn = document.getElementById('authBtn');
+  const otpGroup = document.getElementById('otpGroup');
+  const otpNote = document.getElementById('otpNote');
+  const form = document.getElementById('loginForm');
+  let mode = 'mobile';
+  let otpSent = false;
+
+  toggle.addEventListener('click', (e)=>{
+    e.preventDefault();
+    mode = mode === 'mobile' ? 'email' : 'mobile';
+    mobileGroup.style.display = mode === 'mobile' ? 'block' : 'none';
+    emailGroup.style.display = mode === 'email' ? 'block' : 'none';
+    toggle.textContent = mode === 'mobile' ? 'Email' : 'Mobile number';
+    otpSent = false;
+    otpGroup.style.display = 'none';
+    otpNote.classList.remove('show');
+    authBtn.textContent = 'Generate OTP →';
+  });
+
+  form.addEventListener('submit', (e)=>{
+    e.preventDefault();
+    if (!otpSent){
+      otpSent = true;
+      otpGroup.style.display = 'block';
+      otpNote.classList.add('show');
+      authBtn.textContent = 'Verify & Sign In →';
+    } else {
+      authBtn.textContent = 'Signing in…';
+      setTimeout(()=>{ window.location.href = 'index.html'; }, 700);
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

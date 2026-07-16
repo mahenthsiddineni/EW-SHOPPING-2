@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EW Shopping</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top">
+        <div class="logo">
+  <span class="mark">
+                <img src="EW LOGO.webp" alt="EW Shopping logo" class="logo-img">
+            </span>        </div>
+        <div class="search-bar">
+            <span class="icon">🔍</span>
+            <input type="text" placeholder="Search for products, brands and more…">
+        </div>
+        <div class="top-actions">
+            <div class="dropdown-wrap" id="loginWrap">
+                <a class="item" id="loginTrigger"><span class="icon-circle">👤</span> Login</a>
+                <div class="dropdown-menu" id="loginMenu">
+                    <a href="login.html" class="dropdown-item"><span>→</span> Sign In</a>
+                    <a href="register.html" class="dropdown-item"><span>+</span> Register</a>
+                </div>
+            </div>
+            <a class="item" id="wishlistTrigger"><span class="icon-circle">🤍</span> Wishlist<span class="badge">0</span></a>
+            <a class="item" id="cartTrigger"><span class="icon-circle">🛒</span> Cart<span class="badge">0</span></a>
+            <a class="item"><span class="icon-circle">🏪</span> Seller</a>
+        </div>
+    </header>
+
+    <div class="cat-page-head">
+        <div class="breadcrumb"><a href="index.html">Home</a> › <b id="crumbTitle">Products</b></div>
+        <h1 class="cat-hero-title" id="heroTitle">Products</h1>
+    </div>
+
+    <div class="sort-row" id="sortRow">
+        <button class="sort-pill active" data-sort="relevance">Relevance</button>
+        <button class="sort-pill" data-sort="low">Price – Low to High</button>
+        <button class="sort-pill" data-sort="high">Price – High to Low</button>
+        <button class="sort-pill" data-sort="new">Newest First</button>
+    </div>
+
+    <div class="cat-layout">
+        <aside class="filters-panel">
+            <h3>Filters</h3>
+
+            <div class="filter-group">
+                <h4>Price</h4>
+                <div class="range-values"><span id="priceMin">₹0</span><span id="priceMax">₹2000</span></div>
+                <input type="range" id="priceRange" min="0" max="2000" value="2000">
+            </div>
+
+            <div class="filter-group">
+                <h4 id="brandLabel">Brand</h4>
+                <div id="brandList"></div>
+                <div class="view-more">View 2 More</div>
+            </div>
+
+            <div class="filter-group">
+                <h4 id="secondLabel">Type</h4>
+                <div id="secondList"></div>
+            </div>
+        </aside>
+
+        <div class="cat-results">
+            <p class="results-count" id="resultsCount">Showing products</p>
+            <div class="cat-grid" id="catGrid"></div>
+        </div>
+    </div>
+
+    <footer class="site-footer">EW Shopping</footer>
+
+    <!-- ============ CART DRAWER ============ -->
+    <div class="drawer-overlay" id="cartOverlay"></div>
+    <aside class="side-drawer" id="cartDrawer">
+        <div class="drawer-head">
+            <div><h3>🛒 Shopping Cart</h3><p>0 items</p></div>
+            <button class="drawer-close" id="closeCart">✕</button>
+        </div>
+        <div class="drawer-empty">
+            <div class="empty-icon">🛍️</div>
+            <h4>Your cart is empty</h4>
+            <p>Start adding items to your cart</p>
+            <button class="start-shopping-btn" id="startShoppingBtnCart">Start Shopping</button>
+        </div>
+    </aside>
+
+    <!-- ============ WISHLIST DRAWER ============ -->
+    <div class="drawer-overlay" id="wishlistOverlay"></div>
+    <aside class="side-drawer" id="wishlistDrawer">
+        <div class="drawer-head">
+            <div><h3>🤍 Wishlist</h3><p>0 items</p></div>
+            <button class="drawer-close" id="closeWishlist">✕</button>
+        </div>
+        <div class="drawer-empty">
+            <div class="empty-icon">💌</div>
+            <h4>Your wishlist is empty</h4>
+            <p>Save items you love to find them here later</p>
+            <button class="start-shopping-btn" id="startShoppingBtnWishlist">Start Shopping</button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+    <script src="category.js"></script>
+</body>
+</html>

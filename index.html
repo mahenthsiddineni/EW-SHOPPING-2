@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EW SHOPPING</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="top">
+        <div class="logo">
+            <a href="index.html">
+                <span class="mark">
+                    <img src="EW LOGO.webp" alt="EW Shopping logo" class="logo-img"
+                        onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'EW SHOPPING',className:'logo-fallback'}))">
+                </span>
+            </a>
+        </div>
+        <div class="search-bar">
+            <span class="icon">🔍</span>
+            <input type="text" placeholder="Search for products, brands and more…">
+        </div>
+        <div class="top-actions">
+            <div class="dropdown-wrap" id="loginWrap">
+                <a class="item" id="loginTrigger"><span class="icon-circle">👤</span> Login</a>
+                <div class="dropdown-menu" id="loginMenu">
+                    <a href="login.html" class="dropdown-item"><span>→</span> Sign In</a>
+                    <a href="register.html" class="dropdown-item"><span>+</span> Register</a>
+                </div>
+            </div>
+            <a class="item" id="wishlistTrigger"><span class="icon-circle">🤍</span> Wishlist<span class="badge" id="wishlistCount">0</span></a>
+            <a class="item" id="cartTrigger"><span class="icon-circle">🛒</span> Cart<span class="badge" id="cartCount">0</span></a>
+            <a class="item"><span class="icon-circle">🏪</span> Seller</a>
+        </div>
+    </header>
+
+    <nav class="cat-strip">
+        <div class="cat-pill">
+            <div class="cat-thumb" style="background:#e38622">
+                <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fsubcategories%2Fcategory-9f9c2e62d79297e9343c01bda7d2f41b.webp&w=640&q=75"
+                    alt="T-Shirts" class="cat-img">
+            </div>
+            <div class="cat-label">T-Shirts <span>›</span></div>
+        </div>
+        <div class="cat-pill">
+            <div class="cat-thumb" style="background:#dfe8dd">
+                <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fproduct%2F94482778-1870-4f7f-b51a-9c97abe44af5.webp&w=640&q=75"
+                    alt="Wall Arts" class="cat-img">
+            </div>
+            <div class="cat-label">Wall Arts <span>›</span></div>
+        </div>
+        <div class="cat-pill">
+            <div class="cat-thumb" style="background:#fbe6d4">
+                <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fsubcategories%2Fcategory-c8eb1f6717294a45653822977c3ee22c.webp&w=640&q=75"
+                    alt="Skincare" class="cat-img">
+            </div>
+            <div class="cat-label">Skincare <span>›</span></div>
+        </div>
+        <div class="cat-pill">
+            <div class="cat-thumb" style="background:#e4eef7">
+                <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fsubcategories%2Fcategory-953b79e24a479b58e21f20d8bca20ea1.webp&w=640&q=75"
+                    alt="Bath Essentials" class="cat-img">
+            </div>
+            <div class="cat-label">Bath Essentials <span>›</span></div>
+        </div>
+        <div class="cat-pill">
+            <div class="cat-thumb" style="background:#f6dde3">
+                <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fsubcategories%2Fcategory-77076f7b8d6b115fd0fb3a30a8f7b3bf.webp&w=640&q=75"
+                    alt="Lipsticks" class="cat-img">
+            </div>
+            <div class="cat-label">Lipsticks <span>›</span></div>
+        </div>
+        <div class="cat-pill">
+            <div class="cat-thumb" style="background:#e9e4f4">
+                <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fsubcategories%2Fcategory-64c5a07b28f9b011273e682c9e11de5c.webp&w=640&q=75"
+                    alt="Men's Accessories" class="cat-img">
+            </div>
+            <div class="cat-label">Men's Acc. <span>›</span></div>
+        </div>
+        <div class="cat-pill">
+            <div class="cat-thumb" style="background:#dcecf5">
+                <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fthumbnail%2Fthumb-1767128910870-yvqvau04a1o.webp&w=640&q=75"
+                    alt="Water Purifiers" class="cat-img">
+            </div>
+            <div class="cat-label">Water Purif. <span>›</span></div>
+        </div>
+        <div class="cat-pill">
+            <div class="cat-thumb" style="background:#f7ecd8">
+                <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fsubcategories%2Fcategory-bbe58e09addac5fdcc06cb5540701697.webp&w=640&q=75"
+                    alt="Jewellery" class="cat-img">
+            </div>
+            <div class="cat-label">Jewellery <span>›</span></div>
+        </div>
+        <div class="cat-pill">
+            <div class="cat-thumb" style="background:#f5dede">
+                <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fproduct%2F713f8d85-167f-476d-a450-c1ede236219b.webp&w=640&q=75"
+                    alt="Sports & Fitness" class="cat-img">
+            </div>
+            <div class="cat-label">Sports & Fit. <span>›</span></div>
+        </div>
+        <div class="cat-pill">
+            <div class="cat-thumb" style="background:#dfeee0">
+                <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fsubcategories%2Fcategory-d1820a8f3e0d5f16dbad0624396b8d70.webp&w=640&q=75"
+                    alt="Household" class="cat-img">
+            </div>
+            <div class="cat-label">Household <span>›</span></div>
+        </div>
+        <div class="cat-pill">
+            <div class="cat-thumb" style="background:#f7ecc9">
+                <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fsubcategories%2Fcategory-86ae11dcc7dbd04970b5a29cafa95a31.webp&w=640&q=75"
+                    alt="Pet Accessories" class="cat-img">
+            </div>
+            <div class="cat-label">Pet Acc. <span>›</span></div>
+        </div>
+        <div class="cat-pill">
+            <div class="cat-thumb" style="background:#e6f0d9">
+                <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fsubcategories%2Fcategory-04cad020e460bc03a44c2bf29d6575d3.webp&w=640&q=75"
+                    alt="Headphones" class="cat-img">
+            </div>
+            <div class="cat-label">Headphones <span>›</span></div>
+        </div>
+        <div class="cat-pill">
+            <div class="cat-thumb" style="background:#dceef2">
+                <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fproduct%2F196473f3-8cbd-44aa-841c-da1c6234ee23.webp&w=640&q=75"
+                    alt="Oral Care" class="cat-img">
+            </div>
+            <div class="cat-label">Oral Care <span>›</span></div>
+        </div>
+    </nav>
+
+    <!-- ============ BANNER CAROUSEL (replaces old single .banner block) ============ -->
+    <div class="banner-wrap">
+        <div class="carousel" id="carousel">
+            <div class="carousel-track" id="track">
+
+                <!-- Slide 1 -->
+                <div class="slide" data-bg="light">
+                    <img class="slide-img"
+                        src="https://ewshopping.com/_next/image?url=%2Fsuperuserdisktop.png&w=1920&q=75" alt="">
+                    <div class="slide-overlay"></div>
+                    <div class="copy">
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="slide" data-bg="festive">
+                    <img class="slide-img"
+                        src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fproduct%2F4186fea2-4b42-4b80-bee2-8f05f9eead9c.webp&w=1920&q=75"
+                        alt="">
+                    <div class="slide-overlay"></div>
+                   
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="slide" data-bg="tech">
+                    <img class="slide-img"
+                        src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fproduct%2F45a10fa4-cf7d-4625-9f55-a6c78c632df1.webp&w=1920&q=75"
+                        alt="">
+                    <div class="slide-overlay"></div>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="slide" data-bg="grocery">
+                    <img class="slide-img"
+                        src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fproduct%2F8f719e58-1784-4140-ad5e-3529421f7ca2.webp&w=1920&q=75"
+                        alt="">
+                    <div class="slide-overlay"></div>
+                    <div class="copy">
+                        
+                    </div>
+                    <div class="art"></div>
+                </div>
+
+                <!-- Slide 5 -->
+                <div class="slide" data-bg="home">
+                    <img class="slide-img"
+                        src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fproduct%2F45a10fa4-cf7d-4625-9f55-a6c78c632df1.webp&w=1920&q=75"
+                        alt="">
+                    <div class="slide-overlay"></div>
+                    <div class="copy">
+                  
+                    </div>
+                    <div class="art"></div>
+                </div>
+
+            </div>
+
+            <button class="arrow prev" id="prevBtn" aria-label="Previous slide">‹</button>
+            <button class="arrow next" id="nextBtn" aria-label="Next slide">›</button>
+
+            <div class="dots" id="dots"></div>
+        </div>
+    </div>
+    <!-- ============ END BANNER CAROUSEL ============ -->
+
+    <section class="section">
+        <div class="section-head">
+            <div>
+                <div class="eyebrow"><span class="dot">🔥</span> FASHION PICKS</div>
+                <h2>Women's Fashion</h2>
+            </div>
+            <a class="view-all">View All →</a>
+        </div>
+
+        <div class="product-row">
+            <div class="product-card">
+               <div class="product-thumb">
+    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fcategory-tags%2Fcategory-1767177006994-0l73unepn93.webp&w=256&q=75" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">Saree Collection</div>
+                <div class="product-sub">Silk & cotton</div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-thumb">
+    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1768556837805.webp&w=256&q=75" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">Kurtis Collection</div>
+                <div class="product-sub">Everyday wear</div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-thumb">
+    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fcategory-tags%2Fcategory-1767177939319-atadzee8pkd.webp&w=256&q=75" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">Salwar Suits</div>
+                <div class="product-sub">Festive edit</div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-thumb">
+    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fcategory-tags%2Fcategory-1767177010389-lkma22gkn9.webp&w=256&q=75" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">Lehenga Choli</div>
+                <div class="product-sub">Bridal picks</div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-thumb">
+    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fcategory-tags%2Fcategory-1767177003841-xdlcya052ff.webp&w=256&q=75" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">Bras</div>
+                <div class="product-sub">Everyday comfort</div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-thumb">
+    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fproduct%2F7baf462a-d1bd-4e4f-92cd-b06f86e7a3a5.webp&w=256&q=75" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">Casual Cargo Pants</div>
+                <div class="product-sub">Street style</div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-thumb">
+    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fcategory-tags%2Fcategory-1767177012700-es4uctnwbut.webp&w=256&q=75" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">Tops Collection</div>
+                <div class="product-sub">Summer edit</div>
+            </div>
+
+            <div class="product-card">
+               <div class="product-thumb">
+    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fcategory-tags%2Fcategory-1767177685917-t7soy3xumf8.webp&w=256&q=75" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">Crossbody Bags</div>
+                <div class="product-sub">Everyday carry</div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-thumb">
+    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fcategory-tags%2Fcategory-1767177006994-0l73unepn93.webp&w=256&q=75" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">Shawls Collection</div>
+                <div class="product-sub">Winter ready</div>
+            </div>
+        </div>
+
+    </section>
+    <section class="section">
+        <div class="section-head">
+            <div>
+                <div class="eyebrow"><span class="dot">🔥</span> FASHION PICKS</div>
+                <h2>Men's Fashion</h2>
+            </div>
+            <a class="view-all">View All →</a>
+        </div>
+
+        <div class="product-row">
+
+            <div class="product-card">
+                <div class="product-thumb">
+    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fcategory-tags%2Fcategory-1767179273243-7qkxhtiqn4o.webp&w=256&q=75" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">T-Shirts</div>
+                <div class="product-sub">Casual wear</div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-thumb">
+    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fcdn.ewshopping.com%2Fuploads%2Fcategory-tags%2Fcategory-1767177076077-f109tbh2sib.webp&w=256&q=75" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">Formal Shirts</div>
+                <div class="product-sub">Office wear</div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-thumb">
+    <img src="https://cdn.ewshopping.com/uploads/product/260f1236-e44e-4cfb-a26d-f7a15218e8b1.webp" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">Jeans</div>
+                <div class="product-sub">Slim fit</div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-thumb">
+    <img src="https://cdn.ewshopping.com/uploads/thumbnail/thumb-1767137728446-obh40wgp3nl.webp" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">Shorts</div>
+                <div class="product-sub">Summer wear</div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-thumb">
+    <img src="https://cdn.ewshopping.com/uploads/thumbnail/thumb-1767132372172-ehjodlphh9c.webp" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">Jackets</div>
+                <div class="product-sub">Winter collection</div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-thumb">
+    <img src="https://cdn.ewshopping.com/uploads/product/8f42cc63-88f3-4422-94e4-36206146f2fb.webp" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">Shoes</div>
+                <div class="product-sub">Sports & Casual</div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-thumb">
+    <img src="https://cdn.ewshopping.com/uploads/product/21feb078-4e07-415f-85d2-9a157297727e.webp" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">Watches</div>
+                <div class="product-sub">Premium styles</div>
+            </div>
+
+            <div class="product-card">
+               <div class="product-thumb">
+    <img src="https://cdn.ewshopping.com/uploads/thumbnail/thumb-1767131837452-mghj85nemeo.webp" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">Backpacks</div>
+                <div class="product-sub">Travel essentials</div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-thumb">
+    <img src="https://cdn.ewshopping.com/uploads/product/e936568f-e5a7-402a-a804-3e09b074bf5c.webp" class="product-img" alt="Saree">
+    <span class="deal">DEAL</span>
+</div>
+                <div class="product-title">Caps</div>
+                <div class="product-sub">Trending styles</div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="mega-sale-section">
+
+    <div class="mega-sale-title">
+        <span>⚙</span> MEGA ELECTRONIC SALE
+    </div>
+
+    <div class="mega-wrapper">
+
+        <!-- Headphones -->
+        <div class="mega-card headphones">
+
+            <div class="mega-head">
+                <div>
+                    <p>⚡ MEGA DEALS</p>
+                    <h2>HeadPhones</h2>
+                </div>
+                <div class="fire">🔥</div>
+            </div>
+
+            <div class="mega-grid">
+
+                <div class="mini-product">
+                    <span class="badge">NEW</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1760593113947.webp&w=256&q=75">
+                    <h4>Zebronics</h4>
+                </div>
+
+                <div class="mini-product">
+                    <span class="badge">NEW</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1760592994145.webp&w=256&q=75">
+                    <h4>Noise</h4>
+                </div>
+
+                <div class="mini-product">
+                    <span class="badge">NEW</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1760593197361.webp&w=256&q=75">
+                    <h4>SoundCore</h4>
+                </div>
+
+                <div class="mini-product">
+                    <span class="badge">NEW</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1760593153630.webp&w=256&q=75">
+                    <h4>JBL</h4>
+                </div>
+
+                <div class="mini-product">
+                    <span class="badge">NEW</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1764302120123.webp&w=256&q=75">
+                    <h4>Boat</h4>
+                </div>
+
+                <div class="mini-product">
+                    <span class="badge">NEW</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1760593072107.webp&w=256&q=75">
+                    <h4>Sony</h4>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Mobiles -->
+
+        <div class="mega-card mobiles">
+
+            <div class="mega-head">
+                <div>
+                    <p>⚡ MEGA DEALS</p>
+                    <h2>Mobile</h2>
+                </div>
+                <div class="fire">🔥</div>
+            </div>
+
+            <div class="mega-grid">
+
+                <div class="mini-product">
+                    <span class="badge">NEW</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1760593360949.webp&w=256&q=75">
+                    <h4>Xiaomi</h4>
+                </div>
+
+                <div class="mini-product">
+                    <span class="badge">NEW</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1760593413307.webp&w=256&q=75">
+                    <h4>Vivo</h4>
+                </div>
+
+                <div class="mini-product">
+                    <span class="badge">NEW</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1760593295519.webp&w=256&q=75">
+                    <h4>Oppo</h4>
+                </div>
+
+                <div class="mini-product">
+                    <span class="badge">NEW</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1760593257488.webp&w=256&q=75">
+                    <h4>Samsung</h4>
+                </div>
+
+                <div class="mini-product">
+                    <span class="badge">NEW</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1760593462798.webp&w=256&q=75">
+                    <h4>OnePlus</h4>
+                </div>
+
+                <div class="mini-product">
+                    <span class="badge">NEW</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1760593512422.webp&w=256&q=75">
+                    <h4>Apple</h4>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- LED -->
+
+        <div class="mega-card led">
+
+            <div class="mega-head">
+                <div>
+                    <p>⚡ MEGA DEALS</p>
+                    <h2>LED</h2>
+                </div>
+                <div class="fire">🔥</div>
+            </div>
+
+            <div class="mega-grid">
+
+                <div class="mini-product">
+                    <span class="badge">NEW</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1760592833403.webp&w=256&q=75">
+                    <h4>Xiaomi</h4>
+                </div>
+
+                <div class="mini-product">
+                    <span class="badge">NEW</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1760589686311.webp&w=256&q=75">
+                    <h4>Acer</h4>
+                </div>
+
+                <div class="mini-product">
+                    <span class="badge">NEW</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1760589686311.webp&w=256&q=75">
+                    <h4>Samsung</h4>
+                </div>
+
+                <div class="mini-product">
+                    <span class="badge">NEW</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1760592344304.webp&w=256&q=75">
+                    <h4>LG</h4>
+                </div>
+
+                <div class="mini-product">
+                    <span class="badge">NEW</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1760592433924.webp&w=256&q=75">
+                    <h4>Panasonic</h4>
+                </div>
+
+                <div class="mini-product">
+                    <span class="badge">OFFERS</span>
+                    <img src="https://ewshopping.com/_next/image?url=https%3A%2F%2Fewshoppingsellerapinew.dexterous.in%2Fuploads%2F1760592394579.webp&w=256&q=75">
+                    <h4>Sony</h4>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="campaign-section">
+
+    <div class="campaign-heading">
+        <span>CAMPAIGNS</span>
+        <h2>Deals worth opening</h2>
+    </div>
+
+    <div class="campaign-grid">
+
+        <!-- Gaming -->
+        <div class="campaign-card">
+            <img src="images/gaming-banner.jpg" alt="Gaming">
+
+            <div class="campaign-icon">⭐</div>
+
+            <div class="campaign-content">
+                <h3>Gaming</h3>
+                <a href="#">Shop Now ↗</a>
+            </div>
+        </div>
+
+        <!-- Camera -->
+        <div class="campaign-card">
+            <img src="images/camera-banner.jpg" alt="Camera">
+
+            <div class="campaign-icon">📷</div>
+
+            <div class="campaign-content">
+                <h3>Camera</h3>
+                <a href="#">Shop Now ↗</a>
+            </div>
+        </div>
+
+        <!-- Beauty -->
+        <div class="campaign-card">
+            <img src="images/beauty-banner.jpg" alt="Beauty">
+
+            <div class="campaign-icon">✨</div>
+
+            <div class="campaign-content">
+                <h3>Beauty</h3>
+                <a href="#">Shop Now ↗</a>
+            </div>
+        </div>
+
+        <!-- Makeup -->
+        <div class="campaign-card">
+            <img src="images/makeup-banner.jpg" alt="Makeup">
+
+            <div class="campaign-icon">🔥</div>
+
+            <div class="campaign-content">
+                <h3>Makeup</h3>
+                <a href="#">Shop Now ↗</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+    <footer class="site-footer">EW Shopping
+    </footer>
+
+    <!-- ============ CART DRAWER ============ -->
+    <div class="drawer-overlay" id="cartOverlay"></div>
+    <aside class="side-drawer" id="cartDrawer">
+        <div class="drawer-head">
+            <div>
+                <h3>🛒 Shopping Cart</h3>
+                <p id="cartItemCount">0 items</p>
+            </div>
+            <button class="drawer-close" id="closeCart">✕</button>
+        </div>
+        <div class="drawer-empty">
+            <div class="empty-icon">🛍️</div>
+            <h4>Your cart is empty</h4>
+            <p>Start adding items to your cart</p>
+            <button class="start-shopping-btn" id="startShoppingBtnCart">Start Shopping</button>
+        </div>
+    </aside>
+
+    <!-- ============ WISHLIST DRAWER ============ -->
+    <div class="drawer-overlay" id="wishlistOverlay"></div>
+    <aside class="side-drawer" id="wishlistDrawer">
+        <div class="drawer-head">
+            <div>
+                <h3>🤍 Wishlist</h3>
+                <p id="wishlistItemCount">0 items</p>
+            </div>
+            <button class="drawer-close" id="closeWishlist">✕</button>
+        </div>
+        <div class="drawer-empty">
+            <div class="empty-icon">💌</div>
+            <h4>Your wishlist is empty</h4>
+            <p>Save items you love to find them here later</p>
+            <button class="start-shopping-btn" id="startShoppingBtnWishlist">Start Shopping</button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
